@@ -3,4 +3,4 @@ This is the place for all kind of feedback to the project. It will be regularly 
 
 Greetings from 
 Andreas Macher
-lead developer NoMansScyTrainer
+lead developer NoMansSkyTrainer
