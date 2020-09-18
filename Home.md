@@ -9,7 +9,7 @@ This is in place of the program help. It leads through the individual screens an
 
 ### Installation
 1. [Install SWI Prolog](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Install-SWI-Prolog)
-2. Install Application
+2. [Install Application](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Install-Application)
 3. Uninstall
 
 ### Getting started
