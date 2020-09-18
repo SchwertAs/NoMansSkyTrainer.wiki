@@ -1,2 +1,2 @@
 ![Logo](WikiPictures/Logo.png)
-Welcome to the NoMansSkyTrainer wiki!
+# Welcome to the NoMansSkyTrainer wiki!
