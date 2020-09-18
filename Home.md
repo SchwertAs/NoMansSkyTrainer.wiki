@@ -13,7 +13,7 @@ This is in place of the program help. It leads through the individual screens an
 3. [Uninstall](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Uninstall)
 
 ### Getting started
-1. Start the Trainer
+1. [Start the Trainer](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Start-the-trainer)
 1. Main screen
 1. Language selection screen
 1. Prerequisites of collection screen
