@@ -1,3 +1,5 @@
+![Logo](WikiPictures/Logo.png)  
+
 The trainer needs a SWI Prolog installation to run properly. SWi Prolog is a high efficient programming language, which i used to implement the trainer. SWI Prolog is a free software maintained by the University of Amsterdam/Netherlands.  
 It can be downloaded from [Prolog download](https://www.swi-prolog.org/download/stable)
 
@@ -14,6 +16,6 @@ If your System is Mac OSX choose the Mac download
     Start Installation with a double click at swipl-8.2.1-1.x64.exe  
 ![Istallation was started](WikiPictures/StartInstallation.png)  
     Click "Weiter"  
-
+![Licence agreement](WikiPictures/Lizenzabfrage.png)
 
 \*\) You can determine which Windows type you are using py pressing the Windows Key combined with Pause key.
