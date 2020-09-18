@@ -4,8 +4,7 @@ The trainer needs a SWI Prolog installation to run properly. SWi Prolog is a hig
 It can be downloaded from [Prolog download](https://www.swi-prolog.org/download/stable)
 
 ### Installation prerequisites
-If you have windows you need at least Windows 7  
-If you have Mac OS you need at least Mac OSX 10.12. (Sierra)
+You need at least Windows 7  
 
 ### Choosing the right download
 If your system is Windows 64 bit chose the download for 64 bit Windows 1\)  
