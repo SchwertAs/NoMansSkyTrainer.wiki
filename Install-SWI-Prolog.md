@@ -16,6 +16,28 @@ If your System is Mac OSX choose the Mac download
     Start Installation with a double click at swipl-8.2.1-1.x64.exe  
 ![Istallation was started](WikiPictures/StartInstallation.png)  
     Click "Weiter"  
-![Licence agreement](WikiPictures/Lizenzabfrage.png)
 
+![Licence agreement](WikiPictures/Lizenzabfrage.png)
+    Click "Annehmen"  
+
+![Install options](WikiPictures/PathAbfrage.png)  
+
+    Change to "Add swipl to the system PATH for all users
+    Check "Create swipl Desktop Icon"  
+
+![Install folder](WikiPictures/InstallationsVerzeichnis.png)  
+    Enter appropriate folder (where normally the windows software exists)
+    Click "Weiter"
+
+![Start menu entry](WikiPictures/StartmenuEintrag.png)  
+    Click "Weiter"
+
+![Start menu entry](WikiPictures/Programmodule.png)  
+    Click "Installieren"  
+
+![Progress](WikiPictures/Fortschritt.png)
+    When progressbar reaches end, click "Weiter"
+
+![Progress](WikiPictures/Abgeschlossen.png)  
+    Click "Fertigstellen"
 \*\) You can determine which Windows type you are using py pressing the Windows Key combined with Pause key.
