@@ -1,3 +1,5 @@
+![Logo](WikiPictures/Logo.png)
+
 ## Scope
 NoMansSykTrainer is a support for players of the computer game No Man's Sky published by Hello Games from UK. 
 
