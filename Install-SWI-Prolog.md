@@ -17,14 +17,14 @@ If your System is Mac OSX choose the Mac download
 #### Start
 ![Istallation was started](WikiPictures/StartInstallation.png)  
     Click \"Weiter\"  
+
 #### Licence agreement
-![Licence agreement](WikiPictures/Lizenzabfrage.png)
+![Licence agreement](WikiPictures/Lizenzabfrage.png)  
     Click \"Annehmen\"  
 
 #### Install options
 ![Install options](WikiPictures/PathAbfrage.png)  
-
-    Change to "Add swipl to the system PATH for all users
+    Change to \"Add swipl to the system PATH for all users\"
     Check \"Create swipl Desktop Icon\"  
 
 #### Install folder
