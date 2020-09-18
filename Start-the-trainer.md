@@ -30,6 +30,7 @@ Now the Cmd window should look like that:
 
 ![Server gestartet](WikiPictures/CmdStarted.png)
 
+### Start Trainer (Browser)
 Now take your browser and enter the following Web Adress:
 
     http:/localhost:8000
