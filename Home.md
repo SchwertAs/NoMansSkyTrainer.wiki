@@ -5,7 +5,7 @@ This is in place of the program help. It leads through the individual screens an
 
 ## Contents
 ### Introduction
-1. The idea behind the applicaltion
+1. [The idea behind the applicaltion](Introduction.md)
 
 ### Installation
 1. Install SWI Prolog
