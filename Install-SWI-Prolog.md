@@ -10,8 +10,9 @@ If your system is Windows 64 bit chose the download for 64 bit Windows \*\)
 If your system is Windows 16 bit choose the download for 16 bit Windows  
 If your System is Mac OSX choose the Mac download
 
-### Installation under Windows
-
+### Installation under Windows (64 bit)
+Start Installation with a double click at swipl-8.2.1-1.x64.exe
+![Istallation was started](WikiPictures/StartInstallation.png)
 
 
 \*\) You can determine which Windows type you are using py pressing the Windows Key combined with Pause key.
