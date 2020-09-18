@@ -8,7 +8,7 @@ If you have windows you need at least Windows 7
 If you have Mac OS you need at least Mac OSX 10.12. (Sierra)
 
 ### Choosing the right download
-If your system is Windows 64 bit chose the download for 64 bit Windows \*\)  
+If your system is Windows 64 bit chose the download for 64 bit Windows 1\)  
 If your system is Windows 16 bit choose the download for 16 bit Windows  
 If your System is Mac OSX choose the Mac download
 
@@ -16,32 +16,35 @@ If your System is Mac OSX choose the Mac download
     Start Installation with a double click at swipl-8.2.1-1.x64.exe  
 #### Start
 ![Istallation was started](WikiPictures/StartInstallation.png)  
-    Click "Weiter"  
+    Click \"Weiter\"  
 #### Licence agreement
 ![Licence agreement](WikiPictures/Lizenzabfrage.png)
-    Click "Annehmen"  
+    Click \"Annehmen\"  
 
 #### Install options
 ![Install options](WikiPictures/PathAbfrage.png)  
 
     Change to "Add swipl to the system PATH for all users
-    Check "Create swipl Desktop Icon"  
+    Check \"Create swipl Desktop Icon\"  
 
 #### Install folder
 ![Install folder](WikiPictures/InstallationsVerzeichnis.png)  
     Enter appropriate folder (where normally the windows software exists)
-    Click "Weiter"
+    Click \"Weiter\"
 
 #### Start menu entry
 ![Start menu entry](WikiPictures/StartmenuEintrag.png)  
-    Click "Weiter"
+    Click \"Weiter\"
 
-![Start menu entry](WikiPictures/Programmodule.png)  
-    Click "Installieren"  
+#### Installed modules
+![Installed modules](WikiPictures/Programmodule.png)  
+    Click \"Installieren\"  
 
+#### Progress
 ![Progress](WikiPictures/Fortschritt.png)
-    When progressbar reaches end, click "Weiter"
+    When progressbar reaches end, click \"Weiter\"
 
+#### Finish
 ![Progress](WikiPictures/Abgeschlossen.png)  
-    Click "Fertigstellen"
-\*\) You can determine which Windows type you are using py pressing the Windows Key combined with Pause key.
+    Click \"Fertigstellen\"
+\1\) You can determine which Windows type you are using py pressing the Windows Key combined with Pause key.
