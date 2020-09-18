@@ -24,7 +24,7 @@ If your System is Mac OSX choose the Mac download
 
 #### Install options
 ![Install options](WikiPictures/PathAbfrage.png)  
-    Change to \"Add swipl to the system PATH for all users\"
+    Change to \"Add swipl to the system PATH for all users\"  
     Check \"Create swipl Desktop Icon\"  
 
 #### Install folder
