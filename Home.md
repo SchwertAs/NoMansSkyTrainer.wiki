@@ -3,33 +3,26 @@
 
 This is in place of the program help. It leads through the individual screens and explains how to use the Trainer.
 
-Contents
-
+## Contents
+### Introduction
 1. The idea behind the applicaltion
 
-2. Installation
-2,1. Installing SWI Prolog
-2.2. Install Application
-2.3. Uninstall
+### Installation
+1. Install SWI Prolog
+2. Install Application
+3. Uninstall
 
-Getting started
+### Getting started
+1. Main screen
+1. Language selection screen
+1. Prerequisites of collection screen
+1. Known formulas screen
+1. Star systems
+1. Orbs
+1. Properties of a orb
+1. Collecting details of a orb
+1. Get optimized approach
 
-Main screen
-
-Language selection screen
-
-Prerequisites of collection screen
-
-Known formulas screen
-
-Star systems
-
-Orbs
-
-Properties of a orb
-
-Collecting details of a orb
-
-Get optimized approach
-
-Uninstall
+### Uninstall
+1. Delete application
+1. Uninstall SWI Prolog
