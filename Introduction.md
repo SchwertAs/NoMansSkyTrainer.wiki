@@ -2,9 +2,11 @@
 NoMansSykTrainer is a support for players of the computer game No Man's Sky published by Hello Games from UK. 
 
 ## Purpose of trainer
-The trainer is intendet to support the communiniy of players. The main purpose of the trainer is to find a good approach to make quick efforts in the game. I hope it brings new ideas for players. 
+The trainer is intendet to support players. The main purpose of the trainer is getting a good approach for quick efforts in the game. I hope it brings new ideas for players. 
 
 You can explore materials you even haven't heard of and get a clue how to produce them, and how many units you can earn with the production per hour of playing time.
+
+With its extensive list of formulas for producing and cooking it will always give the optimized way, when you want to get a certain material.
 
 ## Features
 - Comfortably enter your indivitual game situation
