@@ -14,16 +14,16 @@ Navigate to the windows settings. Choose Apps and search for \"SWI\"
 
 ![Uninstallation](WikiPictures/Uninstall.png)
 
-    Click \"Deinstallieren\"  
-    Click again \"Deinstallieren\" in the popup window  
+    Click "Deinstallieren"  
+    Click again "Deinstallieren" in the popup window  
     Click yes in the darkening pop up window  
 
 ![Uninstallation Path](WikiPictures/UninstallPath.png)
 
-    Click \"Deinstallieren\"  
+    Click "Deinstallieren"  
 
 ![Uninstallation Progress](WikiPictures/UninstallProgress.png)
 
-   Click \"Beenden\" after the progressbar reaches its end
+    Click "Beenden" after the progressbar reaches its end
 
 The app is now completely uninstalled (Might be the Path Variable needs to be removed by hand)
