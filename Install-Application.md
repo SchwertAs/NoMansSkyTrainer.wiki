@@ -10,6 +10,7 @@ Take your browser and navigate to https://github.com/SchwertAs/NoMansSkyTrainer/
 Push button \"Download\"  
   
 Navigate to your new created directory and save the exe file.
+
 ![Save Executable](WikiPictures/SaveExe.png)
     Click \"Datei speichern\"
 
