@@ -10,7 +10,6 @@ If you have Mac OS you need at least Mac OSX 10.12. (Sierra)
 ### Choosing the right download
 If your system is Windows 64 bit chose the download for 64 bit Windows 1\)  
 If your system is Windows 16 bit choose the download for 16 bit Windows  
-If your System is Mac OSX choose the Mac download
 
 ### Installation under Windows (64 bit)
     Start Installation with a double click at swipl-8.2.1-1.x64.exe  
