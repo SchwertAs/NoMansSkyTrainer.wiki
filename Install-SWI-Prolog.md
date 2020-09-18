@@ -48,4 +48,4 @@ If your System is Mac OSX choose the Mac download
 ![Progress](WikiPictures/Abgeschlossen.png)  
     Click \"Fertigstellen\"  
 
-\1\) You can determine which Windows type you are using py pressing the Windows Key combined with Pause key.
+1\) You can determine which Windows type you are using py pressing the Windows Key combined with Pause key.
