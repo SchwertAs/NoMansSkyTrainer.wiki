@@ -14,21 +14,25 @@ If your System is Mac OSX choose the Mac download
 
 ### Installation under Windows (64 bit)
     Start Installation with a double click at swipl-8.2.1-1.x64.exe  
+#### Start
 ![Istallation was started](WikiPictures/StartInstallation.png)  
     Click "Weiter"  
-
+#### Licence agreement
 ![Licence agreement](WikiPictures/Lizenzabfrage.png)
     Click "Annehmen"  
 
+#### Install options
 ![Install options](WikiPictures/PathAbfrage.png)  
 
     Change to "Add swipl to the system PATH for all users
     Check "Create swipl Desktop Icon"  
 
+#### Install folder
 ![Install folder](WikiPictures/InstallationsVerzeichnis.png)  
     Enter appropriate folder (where normally the windows software exists)
     Click "Weiter"
 
+#### Start menu entry
 ![Start menu entry](WikiPictures/StartmenuEintrag.png)  
     Click "Weiter"
 
