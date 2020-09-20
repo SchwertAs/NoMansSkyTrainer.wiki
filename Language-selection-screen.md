@@ -3,4 +3,4 @@
 ![Adjust language](WikiPictures/Sprachumschaltung.png)
 
 ## Form zone
-It contains only onw enterable field. Wihin the dropdown choice all possible languages are listed. Choose the wanted language out of this list and then click the ok button below. The reset button will set the choice to the inital value of \"please choose\"
+It contains only one enterable field. Wihin the dropdown choice all possible languages are listed. Choose the wanted language out of this list and then click the ok button below. The reset button will set the choice to the inital value of \"please choose\"
