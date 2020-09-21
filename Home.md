@@ -18,7 +18,7 @@ This is in place of the program help. It leads through the individual screens an
 1. [Language selection screen](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Language-selection-screen)
 1. [Prerequisites of collection screen](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Prerequisites-of-collection)
 1. [Known formulas screen](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Known-formulas-screen)
-1. Star systems
+1. [Star systems](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Enter-star-systems)
 1. Orbs
 1. Properties of a orb
 1. Collecting details of a orb
