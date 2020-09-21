@@ -14,6 +14,8 @@ After you have clicked the ok button you will be displayed the "saved" screen:
 
 ![Saved](WikiPictures/Gespeichert.png)
 
+You can now proceed to the main menu by clicking the link.
+
 ## Possible errors
 If you missed to enter a choice the "please take a choice" screen will be displayed
 

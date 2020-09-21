@@ -52,3 +52,5 @@ Following options can be found unter Motional options wiht their meaning:
 After you have pushed the OK Button the saved screen will appear. This can take up to two minutes - especialy if you already entered a lot of orbs.
 
 ![Saved](WikiPictures/Gespeichert.png)
+
+You can now proceed to the main menu by clicking the link.
