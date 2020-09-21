@@ -41,6 +41,11 @@ Here you can enter the existing facilities of a orb. Each existing facility shou
 - Mining facility  ton like device for harvesting resouce sccumulations automaticely. Needs combustibles
 - Plantation  accumulation of farmed plants. 
 
+After you have checked your facilities and entered the travel times, click the OK button. The saved screen appears
+
+![Star system selection](WikiPictures/Gespeichert.png)
+
+
 ## Measuring travel times
 
 When you are measuring travel times, i would suggest the following assumptions.
@@ -62,3 +67,9 @@ If you are traveling by base terminus the travel time is constant about 40 sec.
 
 If your facility not directly reachable mesure the traveling time maually for instance with a smart phone watch.
 
+## Possible errors
+If you missed to enter a choice in the material class the "please take a choice" screen will be displayed
+
+![Take a choice](WikiPictures/FehlerHimmelsKoerperEigenschaften.png)
+
+If you got this error message, then use the back button and select a choice and click the OK button.
