@@ -4,10 +4,17 @@
 
 ## Form zone
 
-It contains only onw enterable field. Wihin the dropdown choice all possible languages are listed. Choose the wanted language out of this list and then click the ok button below. The reset button will set the choice to the inital value of \"please choose\"
+The form zone contains only one enterable field. Wihin the dropdown choice all possible languages are listed. Choose the wanted language out of this list and then click the ok button below. The reset button will set the choice to the inital value of \"please choose\"
 
 There are two choices at the moment which mean:  
 - de for the german language  
 - en for english language
 
-It contains only one enterable field. Wihin the dropdown choice all possible languages are listed. Choose the wanted language out of this list and then click the ok button below. The reset button will set the choice to the inital value of \"please choose\"
+After you have clicked the ok button you will be displayed the "saved" screen:
+
+![Saved](WikiPictures/Gespeichert.png)
+
+## Possible errors
+If you missed to enter a choice the "please take a choice" screen will be displayed
+
+![Take a choice](WikiPictures/FehlerAuswahl.png)
