@@ -3,7 +3,7 @@
 # This is what it looks like:
 ![Enter star systems](WikiPictures/Sternensysteme.png)
 
-With this dialog you can enter the star systems you have already discovered within the game.
+Here you can enter the star systems you have already discovered within the game.
 
 ## Form zone  
 Here you enter the name of the star systems and their color. Names are typed in, colors are choosen by the drop down box. To choose a color click on the arrow besides the color input field. The drop down list appears. Choose the desired entry by left klicking upon it. Star names can contain white space.
