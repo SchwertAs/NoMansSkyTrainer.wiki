@@ -18,3 +18,5 @@ After you have clicked the ok button you will be displayed the "saved" screen:
 If you missed to enter a choice the "please take a choice" screen will be displayed
 
 ![Take a choice](WikiPictures/FehlerAuswahl.png)
+
+If you got this error message, then use the back button and select a choice and press ok.
