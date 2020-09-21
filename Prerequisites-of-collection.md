@@ -19,7 +19,7 @@ Please check all items already existing in your multi-tool or suit. At the begin
 
 - Mining Beam:  this is the simple mining laser
 - Enhanced Mining Laser:  that is the mining laser and at least the "advanced mining laser A" module
-- Terrain mnipulator
+- Terrain manipulator
 - Wapon:  This is one or more of 
     - Scatter blaster
     - Pulse Splitter
@@ -32,24 +32,22 @@ Please check all items already existing in your multi-tool or suit. At the begin
 
 ### Motional options
 
-Following options can be found unter Motional optins wiht their meaning:
+Following options can be found unter Motional options wiht their meaning:
 
-- Starship applicable:  This means if your starship is able to fly and has equiped at least one of
+- Starship applicable:  Your starship is able to fly and has equiped at least one of
   - Photon Cannon
   - Rocket Launcher
   - Infra Knife
   - Positron Ejector
   - Phase Beam
   - Cyclotron
-- Minint laser mounted on exe vehicle: This means you have at least one exo vehlcle capable of drivig, whish has mounted a Exocraft Mining Laser
+- Mining laser mounted on exo vehlcle: You have at least one exo vehicle capable of drivig, whish has mounted a Exocraft Mining Laser
 
 ### Environment
 
-- freighter existing: This means you own a freighter with warp capability
-- Anomaly / Sphwere available: This means you can summon the space anomaly
+- freighter existing: You own a freighter with warp capability
+- Anomaly / Sphwere available: You can summon the space anomaly
 
-After you have pushed the OK Button the saved screen will appear. This can take up to two minutes.
+After you have pushed the OK Button the saved screen will appear. This can take up to two minutes - especialy if you already entered a lot of orbs.
 
 ![Saved](WikiPictures/Gespeichert.png)
-
-
