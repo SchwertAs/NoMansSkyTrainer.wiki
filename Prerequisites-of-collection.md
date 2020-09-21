@@ -13,7 +13,8 @@ The form zone contains three input groups.
 - Motional options
 - Environment
 
-Please check all items already existing in your multi-tool or suit. At the beginning all facilities are pre selected. So you need to disable those you dont have.
+Please check all items already existing in your multi-tool or suit. At the beginning all facilities are pre selected. So you need to disable those you dont have. At the beginning all facilities are checked already. So you need to uncheck those you do not own.
+
 
 ### Configuration
 
