@@ -27,3 +27,9 @@ Then click the OK button. The saved screen appears.
 
 You can now proceed to the main menu by clicking the link or go back by means of back browser butteon twice if you want to enter formulas for other material classes.
 
+## Possible errors
+If you missed to enter a choice in the material class the "please take a choice" screen will be displayed
+
+![Take a choice](WikiPictures/FehlerAuswahl.png)
+
+If you got this error message, then use the back button and select a choice and press ok.
