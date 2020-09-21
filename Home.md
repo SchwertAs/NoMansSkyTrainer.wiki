@@ -15,14 +15,14 @@ This is in place of the program help. It leads through the individual screens an
 1. [Start the Trainer](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Start-the-trainer)
 
 ### Screens
-1. [Main screen](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/The-main-screen)
-1. [Language selection screen](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Language-selection-screen)
-1. [Prerequisites of collection screen](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Prerequisites-of-collection)
-1. [Known formulas screen](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Known-formulas-screen)
-1. [Star systems](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Enter-star-systems)
-1. [Orbs](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Enter-orbs)
-1. Properties of a orb
-1. Collecting details of a orb
+1. [Function choice](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/The-main-screen)
+1. [Adjust language](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Language-selection-screen)
+1. [Enter prerequisites of collecting](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Prerequisites-of-collection)
+1. [Enter Known formulas](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Known-formulas-screen)
+1. [Enter Star systems](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Enter-star-systems)
+1. [Enter Orbs](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Enter-orbs)
+1. [Enter properties of a orb](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Properties-of-a-orb)
+1. Enter collecting details of a orb
 1. Get optimized approach
 
 ### Uninstall
