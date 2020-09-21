@@ -68,8 +68,8 @@ If you are traveling by base terminus the travel time is constant about 40 sec.
 If your facility not directly reachable mesure the traveling time maually for instance with a smart phone watch.
 
 ## Possible errors
-If you missed to enter a choice in the material class the "please take a choice" screen will be displayed
+If you missed to enter a travel time when checking a facility the travel time missing screen will be displayed
 
 ![Take a choice](WikiPictures/FehlerHimmelsKoerperEigenschaften.png)
 
-If you got this error message, then use the back button and select a choice and click the OK button.
+If you got this error message, then use the back button and enter the travel time and click the OK button again.
