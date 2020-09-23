@@ -1,0 +1,1 @@
+![Logo](WikiPictures/Logo.png)
