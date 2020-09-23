@@ -1,10 +1,10 @@
 ![Logo](WikiPictures/Logo.png)
 
 ## Scope
-NoMansSykTrainer is a support for players of the computer game No Man's Sky published by Hello Games from UK. 
+NoMansSkyTrainer is a support tool for players of the computer game No Man's Sky published by Hello Games from UK. 
 
 ## Purpose of trainer
-The trainer is intendet to support players. The main purpose of the trainer is getting a good approach for quick efforts in the game. I hope it brings new ideas for players. 
+The trainer is intendet to give hints to players. The main purpose is getting a good approach for quick efforts in the game. I hope it brings new ideas for players. 
 
 You can explore materials you even haven't heard of and get a clue how to produce them, and how many units you can earn with the production per hour of playing time.
 

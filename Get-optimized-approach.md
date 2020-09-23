@@ -29,7 +29,7 @@ The materials are grouped by their type.
 - raw materials can be processed (except cooking)
 - products can be made within the suit
 - base parts are available in the build menu, 
-- modules can be purchased in space stations or are known after solving a quests
+- modules can be purchased in space stations or are known after solving quests
 - dishes are everything what a food processor can produce 
 
 After you have entered all options click the OK button. The achieve material screen appears.
