@@ -22,15 +22,15 @@ Then click the OK button. Then he desired material screen appears.
 
 To get the optimized approach the strategy, the amount and the name of the desired material need to be entered:
 - To select the improvement strategy click the desired radio button. 
-- To enter the amount of meterial enter a number in the quantity field. With empty field 1 is assumed.
+- To enter the amount of material enter a number in the quantity field. With empty field 1 is assumed.
 - To select a material use one of the drop down boxes below. 
 
 The materials are grouped by their type. 
-- Raw materials can be processed (except cooking)
-- Products can be made within the suit
+- raw materials can be processed (except cooking)
+- products can be made within the suit
 - base parts are available in the build menu, 
 - modules can be purchased in space stations or are known after solving a quests
-- dishes are everything what a food processor can contain except materials, which are also raw materials 
+- dishes are everything what a food processor can produce 
 
 After you have entered all options click the OK button. The achieve material screen appears.
 
