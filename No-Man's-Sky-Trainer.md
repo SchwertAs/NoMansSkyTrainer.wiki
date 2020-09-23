@@ -1,5 +1,5 @@
 ![Logo](WikiPictures/Logo.png)
-# Welcome to the NoMansSkyTrainer wiki!
+# Welcome to the No Man\'s Sky Trainer Help!
 
 This is in place of the program help. It leads through the individual screens and explains how to use the Trainer.
 
