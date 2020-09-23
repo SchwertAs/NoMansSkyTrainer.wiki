@@ -3,7 +3,7 @@
 # This is what it looks like:
 
 ## Entry of material class
-![Adjust language](WikiPictures/BekannteRezepteMaterialklasse.png)
+![Enter material class](WikiPictures/BekannteRezepteMaterialklasse.png)
 
 First you choose the material class by means of the drop down box. Choose one option by clicking on the arrow besides the enty field and left click your desired option. 
 Then click the OK button. the known formulas screen appears.  
@@ -18,7 +18,7 @@ Material class options and their meanings are:
 
 ## Entry of known formulas
 
-![Adjust language](WikiPictures/BekannteRezepte.png)
+![Enter known formulas](WikiPictures/BekannteRezepte.png)
 
 Then you enter by means of checking the boxes, which formulas you already have dicovered.
 Then click the OK button. The saved screen appears.
