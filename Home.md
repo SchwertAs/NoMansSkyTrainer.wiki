@@ -23,7 +23,7 @@ This is in place of the program help. It leads through the individual screens an
 1. [Enter Orbs](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Enter-orbs)
 1. [Enter properties of a orb](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Properties-of-a-orb)
 1. [Enter collecting details of a orb](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Enter-collecting-details-of-a-orb)
-1. Get optimized approach
+1. [Get optimized approach](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Get-optimized-approach)
 
 ### Uninstall
 3. [Uninstall](https://github.com/SchwertAs/NoMansSkyTrainer/wiki/Uninstall)
