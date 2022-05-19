@@ -22,7 +22,7 @@ When you pass upon a planet picture by mouse, a popup is shown like in the pictu
 
 ![Find orb type](WikiPictures/HimmelskoerperEingebenPlanetentypFinden.png)
 
-The planet type is market with the red arrow.
+The planet type is marked with the red arrow.
 
 This information is needed to choose the appropriate orb type in the input screen. If you do not have discovered the orb by landing upon it, there is also another way to figure out the orb type. You can scan it from space. 
 
