@@ -28,7 +28,7 @@ This information is needed to choose the appropriate orb type in the input scree
 
 ![Find orb type in space](WikiPictures/HimmelskoerperEingebenPlanetentypFindenRaum.png)
 
-The planet type is market with the red arrow.
+The planet type is marked with the red arrow.
 
 After you have entered all orb names and types click the OK button. The saved screen appears.
 
