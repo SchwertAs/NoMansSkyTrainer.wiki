@@ -66,7 +66,7 @@ When you are measuring travel times, i would suggest the following assumptions.
 
 If you are traveling by base terminus the travel time is constant about 40 sec.
 
-If your facility not directly reachable measure the traveling time manually for instance with a smart phone watch.
+If your facility is not directly reachable, measure the traveling time manually for instance with a smart phone watch.
 
 ## Possible errors
 If you missed to enter a travel time when checking a facility the travel time missing screen will be displayed
