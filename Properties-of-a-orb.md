@@ -11,7 +11,7 @@ Then click the OK button. Then he choose orb screen appears.
 
 ## Entry of orb
 
-![Star system selection](WikiPictures/OptimiertesVorgehenHimmelskoerperAuswahl.png)
+![Star system selection](WikiPictures/HimmelskoerperEigenschaftenHimmelskoerperAuswahl.png)
 
 Here you can enter the orb of the data you want to enter. You choose the orb by means of the drop down box. Choose one option by clicking on the arrow besides the enty field and left click your desired option. 
 Then click the OK button. Then he enter orb facilities screen appears.  
