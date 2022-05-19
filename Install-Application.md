@@ -6,10 +6,11 @@ Right klick and choose "New"
 Rename the new folder as you like (i. E. "Trainer")
 
 ### Copy Executable from Github to your new folder
-Take your browser and navigate to https://github.com/SchwertAs/NoMansSkyTrainer/blob/master/noMansSkyTrainer.exe  
-Push button "Download"  
-  
-Navigate to your new created directory and save the exe file.
+Take your browser and navigate to https://github.com/SchwertAs/NoMansSkyTrainer/releases  
+Choose the newest version
+Klick NoMansSkyTrainer.exe
+Navigate to your previously created directory
+Push button "save"  
 
 ![Save Executable](WikiPictures/SaveExe.png)
 
