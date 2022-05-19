@@ -47,7 +47,7 @@ Following options can be found unter Motional options wiht their meaning:
 ### Environment
 
 - freighter existing: You own a freighter with warp capability
-- Anomaly / Sphwere available: You can summon the space anomaly
+- Anomaly / Sphere available: You can summon the space anomaly
 
 After you have pushed the OK Button the saved screen will appear. This can take up to two minutes - especialy if you already entered a lot of orbs.
 
