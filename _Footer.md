@@ -1,1 +1,1 @@
-Powerd by SchwertAs
+Powered by SchwertAs
