@@ -1,6 +1,6 @@
 ![Logo](WikiPictures/Logo.png)
 
-The uninstallation is like the installation deivided in two steps.
+The uninstallation is like the installation divided in two steps.
 
 ## Uninstall application
 
