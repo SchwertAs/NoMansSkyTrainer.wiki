@@ -37,7 +37,7 @@ After you have entered all collectable materials click the OK button. The saved 
 
 You can now proceed to the main menu by clicking the link.
 
-## selectable Materials
+## Selectable Materials
 
 The drop down box contains only materials suitable for the chosen collecting mode.
 
